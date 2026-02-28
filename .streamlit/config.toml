@@ -1,0 +1,7 @@
+[theme]
+primaryColor = "#1e88e5"
+backgroundColor = "#f5f7fa"
+
+[server]
+port = 8501
+maxUploadSize = 200
